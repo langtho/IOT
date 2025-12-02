@@ -1,4 +1,6 @@
-//Library imports
+// Main file for the ESP32 temperature regulation system
+// Handles sensors, actuators, web server and MQTT communication
+
 #include "Arduino.h"
 #include "ArduinoJson.h"
 #include "MakeJSON.h"
@@ -8,28 +10,29 @@
 #include "HttpHandler.h"
 #include "ServerHandler.h"
 #include "MqttHandler.h"
-//PIN Setups
+
+// Pin definitions for all sensors and actuators
 const int TEMPERATURE_PIN =23;
 const int LED_STRIP_PIN= 13;
-const int RADIATEUR_PIN =21;
-const int CLIM_PIN =19;
+const int RADIATEUR_PIN =21;   // heater LED
+const int CLIM_PIN =19;        // cooler LED
 const int FANPIN =27;
 const int ONBOARD_PIN =2;
 const int LightSensor_PIN =A5;
 
-//Temperature Sensor initialisation
+// Temperature sensor uses OneWire protocol (Dallas DS18B20)
 OneWire oneWire(TEMPERATURE_PIN);
 DallasTemperature tempSensor(&oneWire);
 
-//LED strip initialisation
+// LED strip with 5 LEDs, used to show temperature status
 Adafruit_NeoPixel strip(5,LED_STRIP_PIN,NEO_RGB + NEO_KHZ800);
 
-//Definition Thresholds
-const int light_threshold=100;
-const float temperatureLowThreshold=24;
-const float temperatureHighThreshold=26;
+// Thresholds for regulation
+const int light_threshold=100;           // above this = room is occupied
+const float temperatureLowThreshold=24;  // below = too cold
+const float temperatureHighThreshold=26; // above = too hot
 
-//Create the esp_model
+// Main model that stores all ESP data
 esp_model* em=new esp_model;
 
 ServerHandler* WebServer;
@@ -37,46 +40,50 @@ ServerHandler* WebServer;
 void setup() {
    Serial.begin(9600);
 
-   //Initialise Thresholds
+   // Set temperature thresholds in the model
    setThresholds(em,temperatureLowThreshold,temperatureHighThreshold);
 
    em->ident ="P_22500855";
-   //Initialise WIFI
+   
+   // Connect to wifi (tries multiple networks)
    setup_Wifi();
    em->IP = WiFi.localIP().toString();
    em->WiFiSSID= WiFi.SSID();
    em->MAC = WiFi.macAddress();
    Serial.print("ESP32 Web Server IP: ");
    Serial.println(em->IP);
-   //temperature sensor setup
+   
+   // Start the Dallas temperature sensor
    tempSensor.begin();
 
-   //Setup littleFS
+   // Mount the filesystem (stores html/css files)
    initLittleFS();
 
-   //Led strip setup
+   // Initialize the LED strip
    strip.begin();
    delay(1);
    strip.show();
 
-   //CLIM & Radiateur setup
+   // Setup heater and cooler pins (just LEDs in our case)
    pinMode(RADIATEUR_PIN, OUTPUT);
    pinMode(CLIM_PIN, OUTPUT);
 
-   //FAN setup
+   // Fan uses PWM at 25kHz, 8 bit resolution
    ledcAttach(FANPIN, 25000, 8);
-    ledcWrite(FANPIN, 0);
+   ledcWrite(FANPIN, 0);
 
-   //Light detector & onboard setup
-    pinMode(ONBOARD_PIN, OUTPUT);
+   pinMode(ONBOARD_PIN, OUTPUT);
    
+   // Start the web server on port 80
    WebServer = new ServerHandler(em);
    WebServer->begin();
 
+   // Setup MQTT for edge computing communication
    setup_MQTT(em);
 }
 
 void loop() {
+  // Read all sensors and update actuators
   temp_sensor_loop();
   light_sensor_loop();
   led_strip_loop();
@@ -86,15 +93,15 @@ void loop() {
   onboard_loop();
   occupancy_loop();
 
-   WebServer->handleClient();
+  // Handle incoming web requests
+  WebServer->handleClient();
 
-  //Creating and sending Json
+  // Build JSON and send it via HTTP POST
   char payload[1500];
   JsonDocument json = makeJSON_fromstatus(em);
   serializeJson(json, payload);
-   sendHttpPostRequestWithJson(payload,em);
-   //listDir(LittleFS, "/");
-   //readFile(LittleFS,"/index.html");
+  sendHttpPostRequestWithJson(payload,em);
 
-   mqtt_loop(em);
+  // MQTT loop for edge computing (hotspot detection)
+  mqtt_loop(em);
 }

@@ -1,9 +1,13 @@
+// LittleFS utilities
+// Filesystem to store HTML and CSS files for the web server
+// Based on examples from the ESP32 documentation
+
 #ifndef LITTLEFS_UTILS_H
 #define LITTLEFS_UTILS_H
 #include "FS.h"
-#include <LittleFS.h> // Utilisation de LittleFS, le remplaçant de SPIFFS
+#include <LittleFS.h>
 
-// Définir cette option à 'true' permet de formater LittleFS si le montage échoue (utilité lors du premier usage)
+// Format filesystem if mount fails (useful for first time use)
 #define FORMAT_LITTLEFS_IF_FAILED true
 
 // --- Fonctions utilitaires (basées sur les exemples de la documentation) ---
@@ -26,6 +30,7 @@ void listDir(fs::FS &fs, const char * dirname) {
     return;
   }
 
+  // Loop through all files
   File file = root.openNextFile();
   while(file){
     if(file.isDirectory()){
@@ -57,7 +62,6 @@ void readFile(fs::FS&fs, const char* path){
 
   Serial.println("- read from file:");
   Serial.println("------------------------------------");
-  // Affichage du contenu du fichier
   while(file.available()){
     Serial.write(file.read());
   }
@@ -65,18 +69,18 @@ void readFile(fs::FS&fs, const char* path){
   file.close();
 }
 
+// Initialize the filesystem
+// Will format if first time (FORMAT_LITTLEFS_IF_FAILED = true)
 void initLittleFS() {
-    Serial.println("\n--- Démarrage LittleFS ---");
-    // L'option FORMAT_LITTLEFS_IF_FAILED est essentielle pour le premier usage.
+    Serial.println("\n--- Starting LittleFS ---");
     if(!LittleFS.begin(FORMAT_LITTLEFS_IF_FAILED)){
-        Serial.println( "LittleFS Mount Failed. Arrêt.");
-        while(true); // Arrête le programme si le montage échoue
+        Serial.println("LittleFS Mount Failed. Stopping.");
+        while(true); // Stop here if fs fails
     } else {
-        Serial.println(" LittleFS Mounted Successfully.");
-        Serial.printf("Taille Totale: %u, Taille Utilisée: %u\n", LittleFS.totalBytes(), LittleFS.usedBytes());
+        Serial.println("LittleFS Mounted Successfully.");
+        Serial.printf("Total: %u bytes, Used: %u bytes\n", LittleFS.totalBytes(), LittleFS.usedBytes());
     }
 }
 
-// -------------------------------------------------------------------------
 #endif
 

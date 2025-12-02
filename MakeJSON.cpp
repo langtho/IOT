@@ -1,9 +1,14 @@
+// MakeJSON.cpp
+// Functions to build JSON from ESP state
+
 #include "MakeJSON.h"
 
+// Creates a JSON document with all ESP data
+// This is sent via HTTP and MQTT
 JsonDocument makeJSON_fromstatus(esp_model *em){
   JsonDocument parentDoc;
   
-  // --- Status Section ---
+  // Status section: sensors and actuators state
   JsonDocument jdocStat;
   jdocStat["temperature"] = em->temperature;
   jdocStat["light"] = em->luminosity;
@@ -55,6 +60,7 @@ JsonDocument makeJSON_fromstatus(esp_model *em){
   return parentDoc;
 }
 
+// Setter for temperature thresholds
 void setThresholds(esp_model *em, float lt, float ht){
   em->lowThreshold=lt;
   em->highThreshold=ht;

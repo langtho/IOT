@@ -1,18 +1,18 @@
+// Hardware Controller
+// Contains all the loop functions for sensors and actuators
 
-//Library imports
 #include "HardwareController.h"
 
-//Temperature Sensor control logic
+// Read temperature from Dallas DS18B20 sensor
 void temp_sensor_loop(){
   float t;
   tempSensor.requestTemperaturesByIndex(0);
   t = tempSensor.getTempCByIndex(0);
   em->temperature=t;
-
 }
 
-//LED Strip control logic
-
+// LED strip shows the temperature status
+// Blue = cold, Green = ok, Red = hot
 void led_strip_loop(){
   if( em->temperature<em->lowThreshold){
     uint32_t blue = strip.Color(0, 0, 255);
@@ -25,12 +25,11 @@ void led_strip_loop(){
   }else{
     uint32_t green = strip.Color(255, 0, 0);
     strip.fill(green);
-  
   }  
   strip.show();
 }
 
-//Heater control logic (LED as indicator)
+// Turn on heater if temperature is below threshold
 void radiateur_loop(){
   if(em->temperature<em->lowThreshold){
     digitalWrite(RADIATEUR_PIN,HIGH);
@@ -41,7 +40,7 @@ void radiateur_loop(){
   }
 }
 
-//Cli,atisation control logic (LED as indicator)
+// Turn on AC if temperature is above threshold
 void clim_loop(){
   if(em->temperature>em->highThreshold){
     digitalWrite(CLIM_PIN,HIGH);
@@ -53,11 +52,13 @@ void clim_loop(){
   }
 }
 
-//Fan control logic (PWM)
+// Fan speed is proportional to how hot it is
+// Starts at 50, increases by 10 for each degree above threshold
 void fan_loop(){
   
   if(em->temperature>em->highThreshold){
     float fan_speed_float= 50+(em->temperature-em->highThreshold)*10;
+    // Cap at 255 (max PWM value)
     if (fan_speed_float > 255.0) {
             fan_speed_float = 255.0;
     }
@@ -71,15 +72,14 @@ void fan_loop(){
   } 
 }
 
-//Light sensor control logic
+// Read light sensor value (analog)
 void light_sensor_loop(){
   int sensorValue;
   sensorValue=analogRead(LightSensor_PIN);
   em->luminosity=sensorValue;
 }
 
-
-//Occupancy control logic (updates em->isOccupied)
+// Room is considered occupied if light is above threshold
 void occupancy_loop(){
   if (em->luminosity > light_threshold) {
     em->isOccupied = true;
@@ -88,15 +88,16 @@ void occupancy_loop(){
   }
 }
 
+// Handles fire detection and hotspot LED indicator
 void onboard_loop(){
-  // 1. Update the fire detection status 
+  // Fire detection: high temp + dark room = possible fire
   if(em->temperature > em->highThreshold && em->luminosity < light_threshold){
     em->fireDetected = true;
   } else {
     em->fireDetected = false;
   }
 
-  // 2. Control the LED based on the Hotspot status 
+  // Onboard LED shows if we are the hotspot in the area
   if(em->isHotspot){
     digitalWrite(ONBOARD_PIN,HIGH);
   }else{

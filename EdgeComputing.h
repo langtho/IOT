@@ -23,6 +23,7 @@ double calculateDistance(double lat1, double lon1, double lat2, double lon2) {
     return R * c;
 }
 
+// Verifie si un voisin est plus chaud que nous
 bool checkNeighbor(esp_model *me, double neighborLat, double neighborLon, float neighborTemp) {
     double dist = calculateDistance(me->latitude, me->longitude, neighborLat, neighborLon);
 
