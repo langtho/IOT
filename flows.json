@@ -1,0 +1,1476 @@
+[
+    {
+        "id": "02ed4963033053aa",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d6524e9dc91f97f3",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "907424e0795c7454",
+            "cd6d84f54140e9a9",
+            "576cd91327e7fe16",
+            "9e0ce93e86763f97"
+        ],
+        "x": 868,
+        "y": 453,
+        "w": 504,
+        "h": 434
+    },
+    {
+        "id": "fa483f198c6af7cc",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "188b92303e44e2af",
+            "9b6b52dd5f66abd8",
+            "546773df5121f6d4"
+        ],
+        "x": 858,
+        "y": 13,
+        "w": 654,
+        "h": 414
+    },
+    {
+        "id": "ec91030fd90b9973",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "4f41a745a1fb7b50",
+            "b3e43f96a24ea4cd",
+            "d1ebda40d15bba5f",
+            "91bf9d7c8b903bd5",
+            "d5d57853ef464f87",
+            "2e168b34b77634b8",
+            "af2a7de2f0c0ddf5",
+            "3986bcfd69a6a749",
+            "f2ef31cded3741a4",
+            "aaffda0c6f18210e",
+            "d93d6ba16e12535e",
+            "d9e0d503e712b915",
+            "76d55f6aecfedb55",
+            "5d86df99b106a144"
+        ],
+        "x": 874,
+        "y": 919,
+        "w": 452,
+        "h": 442
+    },
+    {
+        "id": "188b92303e44e2af",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "fa483f198c6af7cc",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "e0353ffc9ac60f95",
+            "c8cebac41cbdaf15",
+            "5804a3e1a788458c",
+            "7a710338418269bd",
+            "5a00925cc2910655"
+        ],
+        "x": 894,
+        "y": 39,
+        "w": 592,
+        "h": 162
+    },
+    {
+        "id": "9b6b52dd5f66abd8",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "fa483f198c6af7cc",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "6c17f5fa97b1ee27",
+            "7b7210d6924056bf"
+        ],
+        "x": 894,
+        "y": 219,
+        "w": 432,
+        "h": 82
+    },
+    {
+        "id": "546773df5121f6d4",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "fa483f198c6af7cc",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "c39a0635a9059f7e",
+            "c203275667bc0314"
+        ],
+        "x": 884,
+        "y": 319,
+        "w": 402,
+        "h": 82
+    },
+    {
+        "id": "907424e0795c7454",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "d6524e9dc91f97f3",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "82e1a21cb252db5c",
+            "49ca85a7b2c00e99"
+        ],
+        "x": 894,
+        "y": 479,
+        "w": 452,
+        "h": 82
+    },
+    {
+        "id": "cd6d84f54140e9a9",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "d6524e9dc91f97f3",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "b17e658b2bc2b2d9",
+            "95eafb46f1555803"
+        ],
+        "x": 894,
+        "y": 579,
+        "w": 372,
+        "h": 82
+    },
+    {
+        "id": "576cd91327e7fe16",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "d6524e9dc91f97f3",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "48a05be5cc7cedef",
+            "78268f1786a34cb3"
+        ],
+        "x": 894,
+        "y": 679,
+        "w": 372,
+        "h": 82
+    },
+    {
+        "id": "9e0ce93e86763f97",
+        "type": "group",
+        "z": "02ed4963033053aa",
+        "g": "d6524e9dc91f97f3",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "c5df56924223664e",
+            "5641a47626fe1e00"
+        ],
+        "x": 894,
+        "y": 779,
+        "w": 372,
+        "h": 82
+    },
+    {
+        "id": "8812592040c3636c",
+        "type": "json",
+        "z": "02ed4963033053aa",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 530,
+        "y": 460,
+        "wires": [
+            [
+                "e0353ffc9ac60f95",
+                "6c17f5fa97b1ee27",
+                "82e1a21cb252db5c",
+                "95eafb46f1555803",
+                "48a05be5cc7cedef",
+                "c39a0635a9059f7e",
+                "c8cebac41cbdaf15",
+                "5804a3e1a788458c",
+                "4f41a745a1fb7b50",
+                "b3e43f96a24ea4cd",
+                "d1ebda40d15bba5f",
+                "91bf9d7c8b903bd5",
+                "d5d57853ef464f87",
+                "2e168b34b77634b8",
+                "af2a7de2f0c0ddf5",
+                "5641a47626fe1e00",
+                "2f59a85e67f65879"
+            ]
+        ]
+    },
+    {
+        "id": "e0353ffc9ac60f95",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "188b92303e44e2af",
+        "name": "temperature",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload.temperature",
+                "pt": "msg",
+                "to": "payload.status.temperature",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 990,
+        "y": 160,
+        "wires": [
+            [
+                "5a00925cc2910655"
+            ]
+        ]
+    },
+    {
+        "id": "6c17f5fa97b1ee27",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "9b6b52dd5f66abd8",
+        "name": "light sensitivity",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.light",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1000,
+        "y": 260,
+        "wires": [
+            [
+                "7b7210d6924056bf"
+            ]
+        ]
+    },
+    {
+        "id": "82e1a21cb252db5c",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "907424e0795c7454",
+        "name": "Regulated",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.regul",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 990,
+        "y": 520,
+        "wires": [
+            [
+                "49ca85a7b2c00e99"
+            ]
+        ]
+    },
+    {
+        "id": "95eafb46f1555803",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "cd6d84f54140e9a9",
+        "name": "Fire",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.fire",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 970,
+        "y": 620,
+        "wires": [
+            [
+                "b17e658b2bc2b2d9"
+            ]
+        ]
+    },
+    {
+        "id": "48a05be5cc7cedef",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "576cd91327e7fe16",
+        "name": "Cool",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.cold",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 970,
+        "y": 720,
+        "wires": [
+            [
+                "78268f1786a34cb3"
+            ]
+        ]
+    },
+    {
+        "id": "c39a0635a9059f7e",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "546773df5121f6d4",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.fanspeed",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1000,
+        "y": 360,
+        "wires": [
+            [
+                "c203275667bc0314"
+            ]
+        ]
+    },
+    {
+        "id": "c8cebac41cbdaf15",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "188b92303e44e2af",
+        "name": "low threshold",
+        "rules": [
+            {
+                "t": "set",
+                "p": "lt",
+                "pt": "global",
+                "to": "payload.regul.lt",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 990,
+        "y": 120,
+        "wires": [
+            [
+                "5a00925cc2910655"
+            ]
+        ]
+    },
+    {
+        "id": "5804a3e1a788458c",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "188b92303e44e2af",
+        "name": "high threshold",
+        "rules": [
+            {
+                "t": "set",
+                "p": "ht",
+                "pt": "global",
+                "to": "payload.regul.ht",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1000,
+        "y": 80,
+        "wires": [
+            [
+                "5a00925cc2910655"
+            ]
+        ]
+    },
+    {
+        "id": "4f41a745a1fb7b50",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "room",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.location.room",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 960,
+        "wires": [
+            [
+                "3986bcfd69a6a749"
+            ]
+        ]
+    },
+    {
+        "id": "b3e43f96a24ea4cd",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "lat",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.location.gps.lat",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 1020,
+        "wires": [
+            [
+                "f2ef31cded3741a4"
+            ]
+        ]
+    },
+    {
+        "id": "d1ebda40d15bba5f",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "lon",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.location.gps.lon",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 1080,
+        "wires": [
+            [
+                "aaffda0c6f18210e"
+            ]
+        ]
+    },
+    {
+        "id": "91bf9d7c8b903bd5",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "address",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.location.address",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 960,
+        "y": 1140,
+        "wires": [
+            [
+                "d93d6ba16e12535e"
+            ]
+        ]
+    },
+    {
+        "id": "d5d57853ef464f87",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "ident",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.info.ident",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 1200,
+        "wires": [
+            [
+                "d9e0d503e712b915"
+            ]
+        ]
+    },
+    {
+        "id": "2e168b34b77634b8",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "user",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.info.user",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 1260,
+        "wires": [
+            [
+                "76d55f6aecfedb55"
+            ]
+        ]
+    },
+    {
+        "id": "af2a7de2f0c0ddf5",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "name": "localisation",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.info.loc",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 970,
+        "y": 1320,
+        "wires": [
+            [
+                "5d86df99b106a144"
+            ]
+        ]
+    },
+    {
+        "id": "5641a47626fe1e00",
+        "type": "change",
+        "z": "02ed4963033053aa",
+        "g": "9e0ce93e86763f97",
+        "name": "Heat",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.status.heat",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 970,
+        "y": 820,
+        "wires": [
+            [
+                "c5df56924223664e"
+            ]
+        ]
+    },
+    {
+        "id": "5a00925cc2910655",
+        "type": "function",
+        "z": "02ed4963033053aa",
+        "g": "188b92303e44e2af",
+        "name": "function 1",
+        "func": "let lt = global.get('lt') || 20;\nlet ht = global.get('ht') || 30;\n\nmsg.payload = msg.payload.temperature;\n\nmsg.ui_update = {\n\"segments\": [\n  {\"color\": \"#26F7FD\", \"from\": 0},\n  {\"color\": \"#00FF00\", \"from\": lt},\n  {\"color\": \"#FF0000\", \"from\": ht}\n    ]\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1220,
+        "y": 120,
+        "wires": [
+            [
+                "7a710338418269bd"
+            ]
+        ]
+    },
+    {
+        "id": "3986bcfd69a6a749",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "307f27de959a39bb",
+        "order": 2,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "Room:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "f2ef31cded3741a4",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "307f27de959a39bb",
+        "order": 3,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "lat:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "aaffda0c6f18210e",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "307f27de959a39bb",
+        "order": 4,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "lon:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "d93d6ba16e12535e",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "307f27de959a39bb",
+        "order": 1,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "address:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1220,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "d9e0d503e712b915",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "a892d76a1a22acaa",
+        "order": 2,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "Ident:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 1200,
+        "wires": []
+    },
+    {
+        "id": "76d55f6aecfedb55",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "a892d76a1a22acaa",
+        "order": 1,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "User:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "5d86df99b106a144",
+        "type": "ui-text",
+        "z": "02ed4963033053aa",
+        "g": "ec91030fd90b9973",
+        "group": "a892d76a1a22acaa",
+        "order": 3,
+        "width": "1",
+        "height": "1",
+        "name": "",
+        "label": "localisation:",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1230,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "7b7210d6924056bf",
+        "type": "ui-gauge",
+        "z": "02ed4963033053aa",
+        "g": "9b6b52dd5f66abd8",
+        "name": "Light sensitivity",
+        "group": "20b23364ba1af447",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Light Sensitivity",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "",
+        "icon": "lightbulb-on",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "100",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "400",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1220,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c203275667bc0314",
+        "type": "ui-gauge",
+        "z": "02ed4963033053aa",
+        "g": "546773df5121f6d4",
+        "name": "Fanspeed",
+        "group": "20b23364ba1af447",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Fanspeed",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "",
+        "icon": "fan",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "255",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1200,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7a710338418269bd",
+        "type": "ui-gauge",
+        "z": "02ed4963033053aa",
+        "g": "188b92303e44e2af",
+        "name": "Temperature",
+        "group": "20b23364ba1af447",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "thermometer",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1390,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49ca85a7b2c00e99",
+        "type": "ui-led",
+        "z": "02ed4963033053aa",
+        "g": "907424e0795c7454",
+        "name": "Regulation active",
+        "group": "644c486142ee0bcb",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "System is working",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "HALT",
+                "valueType": "str",
+                "color": "#d1d1d1"
+            },
+            {
+                "value": "RUNNING",
+                "valueType": "str",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1230,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "b17e658b2bc2b2d9",
+        "type": "ui-led",
+        "z": "02ed4963033053aa",
+        "g": "cd6d84f54140e9a9",
+        "name": "FIRE",
+        "group": "644c486142ee0bcb",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "label": "Fire detected",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#d1d1d1"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1190,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "c5df56924223664e",
+        "type": "ui-led",
+        "z": "02ed4963033053aa",
+        "g": "9e0ce93e86763f97",
+        "name": "Cooler",
+        "group": "644c486142ee0bcb",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Climatisation",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "ON",
+                "valueType": "str",
+                "color": "#0befdf"
+            },
+            {
+                "value": "OFF",
+                "valueType": "str",
+                "color": "#d1d1d1"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1190,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "78268f1786a34cb3",
+        "type": "ui-led",
+        "z": "02ed4963033053aa",
+        "g": "576cd91327e7fe16",
+        "name": "Heater",
+        "group": "644c486142ee0bcb",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "label": "Heater",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "ON",
+                "valueType": "str",
+                "color": "#ff0000"
+            },
+            {
+                "value": "OFF",
+                "valueType": "str",
+                "color": "#d1d1d1"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1190,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "63c73b86a2eebd3b",
+        "type": "http in",
+        "z": "02ed4963033053aa",
+        "name": "ESPPOST",
+        "url": "/esp",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 200,
+        "y": 340,
+        "wires": [
+            [
+                "8812592040c3636c"
+            ]
+        ]
+    },
+    {
+        "id": "2f59a85e67f65879",
+        "type": "debug",
+        "z": "02ed4963033053aa",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "ce9e650d2666c99a",
+        "type": "http request",
+        "z": "02ed4963033053aa",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": false,
+        "url": "",
+        "persist": false,
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 270,
+        "y": 1680,
+        "wires": [
+            [
+                "77544f4e420697b6",
+                "0dbe3f7c1d5b5174"
+            ]
+        ]
+    },
+    {
+        "id": "77544f4e420697b6",
+        "type": "ui-slider",
+        "z": "02ed4963033053aa",
+        "group": "92a803b74b8b588d",
+        "name": "HighTheshold",
+        "label": "high Temperature Threshold",
+        "tooltip": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "-10",
+        "max": "40",
+        "step": "0.1",
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 980,
+        "y": 1580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0dbe3f7c1d5b5174",
+        "type": "ui-slider",
+        "z": "02ed4963033053aa",
+        "group": "92a803b74b8b588d",
+        "name": "LowTheshold",
+        "label": "low Temperature Threshold",
+        "tooltip": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "-20",
+        "max": "30",
+        "step": "0.1",
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 970,
+        "y": 1640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "307f27de959a39bb",
+        "type": "ui-group",
+        "name": "Location",
+        "page": "091709efe4e631fc",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a892d76a1a22acaa",
+        "type": "ui-group",
+        "name": "Info",
+        "page": "091709efe4e631fc",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "20b23364ba1af447",
+        "type": "ui-group",
+        "name": "Live Data",
+        "page": "091709efe4e631fc",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "644c486142ee0bcb",
+        "type": "ui-group",
+        "name": "Status LEDs",
+        "page": "091709efe4e631fc",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "92a803b74b8b588d",
+        "type": "ui-group",
+        "name": "Threshold Input",
+        "page": "091709efe4e631fc",
+        "width": 6,
+        "height": 1,
+        "order": -1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "091709efe4e631fc",
+        "type": "ui-page",
+        "name": "Clima regulation Dashboard",
+        "ui": "4c8f795d1d5828f8",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "06c16c7f5589c464",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "4c8f795d1d5828f8",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "dashboard",
+        "navigationStyle": "default",
+        "titleBarStyle": "hidden",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "06c16c7f5589c464",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#cc0000",
+            "primary": "#141414",
+            "bgPage": "#191919",
+            "groupBg": "#2d2d2d",
+            "groupOutline": "#00bfff"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "23dc68a0f233a613",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.29.0",
+            "@flowfuse/node-red-dashboard-2-ui-led": "1.1.0"
+        }
+    }
+]
