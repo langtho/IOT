@@ -100,7 +100,7 @@ void loop() {
   char payload[1500];
   JsonDocument json = makeJSON_fromstatus(em);
   serializeJson(json, payload);
-  sendHttpPostRequestWithJson(payload,em);
+  //sendHttpPostRequestWithJson(payload,em);
 
   // MQTT loop for edge computing (hotspot detection)
   mqtt_loop(em);

@@ -37,7 +37,7 @@ typedef struct {
  String IP;
 
  // MQTT broker config
- String target_ip = "mqtt.claveille.fr"; 
+ String target_ip = "10.0.1.58"; 
  int target_port = 1883;
  int target_sp = 5;        // send period in seconds
 

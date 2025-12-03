@@ -21,6 +21,10 @@ esp_model* global_em_ptr;
 int mqtt_reconnect_tries = 0; 
 const int MAX_RECONNECT_TRIES = 5;
 
+
+bool updated=false;
+unsigned long last_update=0;
+
 // Called when we receive a message from another ESP
 void mqtt_callback(char* topic, byte* payload, unsigned int length) {
   // Print raw message for debug
@@ -59,6 +63,7 @@ void mqtt_callback(char* topic, byte* payload, unsigned int length) {
       if (checkNeighbor(global_em_ptr, nLat, nLon, nTemp)) {
           global_em_ptr->isHotspot = false; 
           Serial.printf(">>> HOTSPOT LOST to %s (Temp: %.2f)\n", sender_ident, nTemp);
+          updated=true;
       }
   }
 }
@@ -131,9 +136,18 @@ void mqtt_loop(esp_model *em) {
     Serial.println(payload);
 
     client.publish(mqtt_topic_pub, payload);
+   
+  }
 
-    // Assume we are hotspot until proven otherwise
-    em->isHotspot = true; 
+  // If in 1,5x messagecyle we haven't been in the if clause that says we have a hotter neighbor = we are the hotter neighbor
+  if (now - last_update > ((em->target_sp * 1000)*1.5 )){
+      if(updated){
+      }else{
+        global_em_ptr->isHotspot = true;
+        
+      }
+      last_update = now;
+      updated=false;
   }
 }
 
