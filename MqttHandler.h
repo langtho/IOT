@@ -105,7 +105,7 @@ void reconnect() {
     }
 }
 
-// Main MQTT loop, call this in loop()
+// Main MQTT loop, called in loop()
 void mqtt_loop(esp_model *em) {
   unsigned long now = millis();
   
@@ -119,12 +119,9 @@ void mqtt_loop(esp_model *em) {
   }
   client.loop(); 
 
-  // Publish data every target_sp seconds
+  // Publish data every target seconds
   if (now - lastMsg > (em->target_sp * 1000)) { 
     lastMsg = now;
-    
-    // Assume we are hotspot until proven otherwise
-    em->isHotspot = true; 
 
     char payload[2048];
     JsonDocument json = makeJSON_fromstatus(em);
@@ -134,6 +131,9 @@ void mqtt_loop(esp_model *em) {
     Serial.println(payload);
 
     client.publish(mqtt_topic_pub, payload);
+
+    // Assume we are hotspot until proven otherwise
+    em->isHotspot = true; 
   }
 }
 

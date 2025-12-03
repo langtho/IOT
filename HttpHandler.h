@@ -25,11 +25,13 @@ void sendHttpPostRequestWithJson(String payload, esp_model* em) {
   String jsonPayload = payload;
 
   // Debug output
+  /*
   USE_SERIAL.println("\n***  POST ***");
   USE_SERIAL.print("URL: ");
   USE_SERIAL.println(serverPath);
   USE_SERIAL.print("Payload (JSON): ");
   USE_SERIAL.println(jsonPayload);
+  */
 
   // Send the POST request
   int httpResponseCode = http.POST(jsonPayload);
